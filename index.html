@@ -3,122 +3,332 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Respredica Auto Publisher Privacy Policy</title>
+  <title>Respredica Auto Publisher</title>
+
   <style>
+    :root {
+      --primary: #8b4a6f;
+      --primary-dark: #64334f;
+      --background: #faf7f2;
+      --card: #ffffff;
+      --text: #2f2f2f;
+      --muted: #666666;
+      --border: #eadfea;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.7;
       margin: 0;
-      background: #faf7f2;
-      color: #2f2f2f;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
     }
-    .container {
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 35px;
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      padding: 60px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 16px auto 0;
+      font-size: 18px;
+      color: #f5eaf1;
+    }
+
+    nav {
       background: white;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      text-align: center;
+      padding: 14px 10px;
+    }
+
+    nav a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 980px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 18px;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
     }
-    h1 {
-      color: #8b4a6f;
-      margin-bottom: 5px;
-    }
+
     h2 {
-      color: #5f5f5f;
-      margin-top: 30px;
+      color: var(--primary-dark);
+      margin-top: 0;
+      font-size: 26px;
     }
-    .subtitle {
-      color: #777;
-      margin-bottom: 30px;
+
+    h3 {
+      color: var(--primary);
+      margin-bottom: 8px;
     }
-    .footer {
-      margin-top: 40px;
+
+    .badge {
+      display: inline-block;
+      background: #f4e8ef;
+      color: var(--primary-dark);
+      padding: 6px 12px;
+      border-radius: 999px;
       font-size: 14px;
-      color: #777;
-      border-top: 1px solid #eee;
-      padding-top: 20px;
+      font-weight: bold;
+      margin-bottom: 18px;
     }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .mini-card {
+      background: #fcfaf8;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .mini-card strong {
+      color: var(--primary-dark);
+    }
+
     a {
-      color: #8b4a6f;
+      color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 32px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px 8px;
+      }
+
+      section {
+        padding: 24px;
+      }
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
+
+  <header id="home">
     <h1>Respredica Auto Publisher</h1>
-    <p class="subtitle">Privacy Policy and Terms of Use</p>
-
-    <p><strong>Last updated:</strong> July 2026</p>
-
-    <h2>About This Application</h2>
     <p>
-      Respredica Auto Publisher is a private automation application developed for personal business use.
-      The application is used by the owner to create, schedule, and publish Pins to the owner's Pinterest Business account.
+      Official documentation, privacy policy, and terms of use for the private Respredica Pinterest publishing application.
     </p>
+  </header>
 
-    <h2>Purpose of the Application</h2>
-    <p>
-      The application helps publish Pinterest Pins related to digital products, Etsy listings, and Canva templates owned by Respredica.
-      It is not offered as a public service and is not intended for use by other Pinterest users.
-    </p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#security">Data Security</a>
+    <a href="#terms">Terms</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-    <h2>Information Collected</h2>
-    <p>
-      This application does not collect, store, sell, rent, or share personal information from Pinterest users.
-    </p>
-    <p>
-      The application may access the Pinterest account authorized by the owner through Pinterest OAuth only for the purpose of publishing and scheduling Pins.
-    </p>
+  <main>
 
-    <h2>How Information Is Used</h2>
-    <p>
-      Pinterest API access is used only to:
-    </p>
-    <ul>
-      <li>Create and publish Pins</li>
-      <li>Schedule Pins</li>
-      <li>Add Pin titles, descriptions, images, and destination links</li>
-      <li>Link Pins to the owner's Etsy product pages or related business pages</li>
-    </ul>
+    <section id="about">
+      <span class="badge">Private Business Application</span>
+      <h2>About This Application</h2>
+      <p>
+        Respredica Auto Publisher is a private automation application developed by Respredica for personal business use.
+        The application is used only by the owner to create, schedule, and publish Pins to the owner's Pinterest Business account.
+      </p>
+      <p>
+        The application supports Pinterest content publishing for digital products, Etsy listings, Canva templates, and related Respredica business materials.
+        It is not offered as a public service and is not intended for use by other Pinterest users.
+      </p>
+    </section>
 
-    <h2>Data Sharing</h2>
-    <p>
-      No Pinterest user data or personal information is sold, shared, rented, transferred, or disclosed to third parties.
-    </p>
+    <section id="features">
+      <h2>Application Purpose and Features</h2>
+      <p>
+        The purpose of Respredica Auto Publisher is to streamline Pinterest publishing for Respredica's own digital product content.
+      </p>
 
-    <h2>Data Storage</h2>
-    <p>
-      This application does not permanently store Pinterest user data.
-      Any access tokens or credentials used for authentication are handled only for the purpose of connecting to the owner's Pinterest account.
-    </p>
+      <div class="grid">
+        <div class="mini-card">
+          <strong>Pin Creation</strong>
+          <p>Create and publish Pins using approved Pinterest API access.</p>
+        </div>
 
-    <h2>Third-Party Services</h2>
-    <p>
-      The application may interact with Pinterest through the official Pinterest API.
-      It may also link Pins to Etsy product pages owned by Respredica.
-    </p>
+        <div class="mini-card">
+          <strong>Scheduling</strong>
+          <p>Prepare Pinterest content in advance and publish it according to a planned schedule.</p>
+        </div>
 
-    <h2>Terms of Use</h2>
-    <p>
-      This application is private and used only by the owner of Respredica.
-      It must not be used for spam, scraping, unauthorized account access, mass following, commenting, messaging, or any activity that violates Pinterest's policies.
-    </p>
+        <div class="mini-card">
+          <strong>Business Content</strong>
+          <p>Publish Pins related to digital products, Etsy listings, Canva templates, and Respredica content.</p>
+        </div>
 
-    <h2>Contact</h2>
-    <p>
-      For questions about this Privacy Policy or this application, please contact:
-    </p>
-    <p>
-      <strong>Somayeh Ghazalbash</strong><br>
-      Email: <a href="mailto:s.ghazalbash@gmail.com">s.ghazalbash@gmail.com</a>
-    </p>
+        <div class="mini-card">
+          <strong>Owner-Only Use</strong>
+          <p>The app manages only the owner's Pinterest Business account and does not manage third-party accounts.</p>
+        </div>
+      </div>
+    </section>
 
-    <div class="footer">
-      © 2026 Respredica. All rights reserved.
-    </div>
-  </div>
-  <!-- redeploy -->
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last updated:</strong> July 2026</p>
+
+      <h3>Information Collected</h3>
+      <p>
+        This application does not collect, store, sell, rent, or share personal information from Pinterest users.
+      </p>
+      <p>
+        The application may access the Pinterest account authorized by the owner through Pinterest OAuth solely for publishing and scheduling Pins.
+      </p>
+
+      <h3>How Information Is Used</h3>
+      <p>Pinterest API access is used only to:</p>
+      <ul>
+        <li>Create and publish Pins</li>
+        <li>Schedule Pins</li>
+        <li>Add Pin titles, descriptions, images, and destination links</li>
+        <li>Link Pins to the owner's Etsy product pages or related Respredica business pages</li>
+      </ul>
+
+      <h3>Data Sharing</h3>
+      <p>
+        No Pinterest user data or personal information is sold, shared, rented, transferred, or disclosed to third parties.
+      </p>
+
+      <h3>Data Storage</h3>
+      <p>
+        This application does not permanently store Pinterest user data.
+        Authentication credentials or tokens, if used, are handled only for secure connection to the owner's Pinterest account.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>Data Security</h2>
+      <p>
+        Respredica Auto Publisher follows the principle of minimum required access.
+        The application requests only the permissions necessary to create, schedule, and publish Pins through the official Pinterest API.
+      </p>
+      <p>
+        The application does not request access for scraping, messaging, commenting, following, or managing accounts that do not belong to the owner.
+      </p>
+      <p>
+        The application is designed for responsible use and must comply with Pinterest's developer policies, platform rules, and API rate limits.
+      </p>
+    </section>
+
+    <section id="terms">
+      <h2>Terms of Use</h2>
+      <p>
+        Respredica Auto Publisher is a private internal business tool used only by the owner of Respredica.
+      </p>
+      <p>The application must not be used for:</p>
+      <ul>
+        <li>Spam or misleading content</li>
+        <li>Scraping Pinterest content or user data</li>
+        <li>Unauthorized access to Pinterest accounts</li>
+        <li>Mass following, commenting, or messaging</li>
+        <li>Any activity that violates Pinterest's policies or applicable laws</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Who can use this application?</h3>
+      <p>
+        Only the owner of Respredica uses this application. It is not available to the public.
+      </p>
+
+      <h3>Does this app manage other Pinterest accounts?</h3>
+      <p>
+        No. The application only manages the owner's Pinterest Business account.
+      </p>
+
+      <h3>Does this app collect user data?</h3>
+      <p>
+        No. The application does not collect, store, sell, or share personal information from Pinterest users.
+      </p>
+
+      <h3>Is this a public app?</h3>
+      <p>
+        No. It is a private automation tool for Respredica's own Pinterest publishing workflow.
+      </p>
+
+      <h3>Does this app use the official Pinterest API?</h3>
+      <p>
+        Yes. The application is intended to use Pinterest's official API for authorized Pin creation and scheduling.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        For questions about this application, privacy policy, or terms of use, please contact:
+      </p>
+      <p>
+        <strong>Respredica</strong><br />
+        Developer: Somayeh Ghazalbash<br />
+        Email: <a href="mailto:s.ghazalbash@gmail.com">s.ghazalbash@gmail.com</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Respredica. All rights reserved.
+  </footer>
+
 </body>
 </html>
